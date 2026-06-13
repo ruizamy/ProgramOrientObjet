@@ -4,22 +4,22 @@ package hitspoo;
  *
  * @author Angelica Ruiz Rivera
  */
+
 public class Persona {
-    //Atributos
+    //ATRIBUTOS
     private String nombre;
     private String apellido;
-    private int edad;
+    int edad;
     private char genero;
     
-    //Metodo constructor, despues de instanciar en la clase se debe definir el metodo
-    
+    //CONSTRUCTOR
     public Persona(String _nombre, String _apellido, int _edad, char _genero){
         this.nombre = _nombre;
         this.apellido = _apellido;
         this.edad = _edad;
         this.genero = _genero;
     }
-//Para crear de manera automatica los get y set has clic derecho -inset code- getter y setter, luego seleecionas todos
+
     public String getNombre() {
         return nombre;
     }
@@ -52,11 +52,9 @@ public class Persona {
         this.genero = genero;
     }
     
-    public void imprimir() {
-    System.out.println("Nombre: " + getNombre());
-    System.out.println("Apellido: " + getApellido());
-    System.out.println("Edad: " + getEdad());
-    System.out.println("Genero: " + getGenero());
-}
-    
+    public void imprimir(){
+        System.out.println("El nombre es: " + getNombre() + " " + getApellido());
+        System.out.println("Su edad es: " + getEdad());
+        System.out.println("Pertenece al genero " + getGenero());
+    }
 }
